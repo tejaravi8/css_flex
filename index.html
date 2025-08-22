@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav{
+            display: flex;
+            position:fixed;
+            top: 0px;
+            column-gap:350px ;
+            background-color: #fffefd;
+            height: 30px;
+            padding-top: 10px;
+            margin: #fffefd 50px;
+            color: black;
+
+
+        }
+        .parent1{
+            flex-wrap: wrap;
+            display: flex;
+            justify-content: center;
+            align-items: start;
+        }
+        .parent1>h1{
+            position: relative;
+            right: 1470px;
+            top: 680px;
+            color: hsla(45, 2%, 33%, 0.677);
+            z-index: 10;
+        }
+
+        .parent2{
+            display: flex;
+            justify-content: center;
+            column-gap: 50px;
+            height: 700px;
+        }
+
+        .parent2 .child{
+            width: 460px;
+            justify-items: center;
+            font-size: 20px;
+        }
+        .parent3{
+            display: flex;
+            justify-content: center;
+            column-gap: 100px;
+            height: 700px;
+        }
+
+        .footer{
+            height: 100px;
+            background-color: hsl(0, 1%, 71%);
+            justify-items: center;
+        }
+        .footer p{
+            position: relative;
+            top: 50px;
+        }
+        .parent3>.child>h1{
+            position: relative;
+            left: 100px;
+        }
+        .parent4{
+            position: relative;
+            left: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="one"><a href="#Gourmet">Gourmet au Catering</a></div>
+        <div class="two"><a href="#about">About</a></div>
+        <div class="three"><a href="#menu">Menu</a></div>
+        <div class="four"><a href="#contact">Contact</a></div>
+    </div>
+    <div class="parent1">
+        <img id="Gourmet" src="https://www.w3schools.com/w3images/hamburger.jpg" alt="Burger">
+        <h1 >Le Catering</h1>
+    </div>
+    <br >
+
+    <div class="parent2" id="about">
+        <img  src="https://www.w3schools.com/w3images/tablesetting2.jpg" alt="tablesetting">
+
+        <div class="child">
+            <h1 >About Catering</h1>
+            <p><pre> </pre></p>
+            <p>Tradition since 1889</p>
+            <p>The Catering was founded in blabla by Mr. Smith in lorem ipsum dolor sit amet, consectetur adipiscing elit consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute iruredolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.We only use <mark>seasonal</mark> ingredients.</p>
+            <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod temporincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+    </div>
+    <br>
+    <hr width="1200px">
+<br><br><br id="menu">
+    <div class="parent3" >
+        <div class="child" >
+            <h1 >Our Menu</h1>
+            <pre> </pre>
+            <h2>Bread Basket</h2>
+            <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+            <pre> </pre>
+            <h2>Bread Basket</h2>
+            <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+            <pre> </pre>
+            <h2>Bread Basket</h2>
+            <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+            <pre> </pre>
+            <h2>Bread Basket</h2>
+            <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+            <pre> </pre>
+            <h2>Bread Basket</h2>
+            <p>Assortment of fresh baked fruit breads and muffins 5.50</p>
+        </div>
+        <img src="https://www.w3schools.com/w3images/tablesetting.jpg" alt="">
+    </div>
+    <br><br><br>
+    <hr width="1200px">
+    
+    <div class="parent4" id="contact">
+        <h1>Contact</h1>
+        <p>We offer full-service catering for any event, large or small. We understand your needs and we will cater the food to satisfy the biggerst criteria of them all, both look and taste. Do not hesitate to contact us.</p>
+        <h4 style="color: #3894d1;">Catering Service, 42nd Living St, 43043 New York, NY</h4>
+        <p>You can also contact us by phone 00553123-2323 or email catering@catering.com, or you can send us a message here:</p>
+        <input type="text" placeholder="Name" style="border: 2px; border-color: black; height: 50px; width: 800px;">
+        <input type="text" placeholder="How Many People" style="border: 2px; border-color: black; height: 50px; width: 800px;">
+        <input type="date" placeholder="Name" style="border: 2px; border-color: black; height: 50px; width: 800px;">
+        <input type="text" placeholder="Message" style="border: 2px; border-color: black; height: 50px; width: 800px;">
+        <p style="background-color: #707274; height: 30px; width: 130px;padding-top: 10px;padding-left: 10px;">SEND MESSAGE</p>
+        
+    </div>
+
+    <div class="footer">
+        <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp">w3.css</a></p>
+    </div>
+
+</body>
+</html>
